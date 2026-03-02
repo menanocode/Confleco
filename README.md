@@ -219,3 +219,9 @@ This project is developed for academic and educational purposes.
 ---
 
 Built with ❤️ using Next.js, FastAPI, and GDELT
+
+Website Preview:
+<img width="1830" height="995" alt="bisa" src="https://github.com/user-attachments/assets/9f470fff-72c6-4b27-b5d6-9a2db37c26ee" />
+<img width="1840" height="996" alt="dasboard" src="https://github.com/user-attachments/assets/16390dd2-a1a5-4504-bc3c-2b7c2c75e1ae" />
+
+
